@@ -1,0 +1,1 @@
+![sky](http://blog-imgs-38.fc2blog.us/k/a/m/kamiys/119_639648.jpg)
